@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday Devil 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Start -->
+  <div id="start">
+    <h1>A surprise is waiting for you 😏🎁</h1>
+    <button onclick="openEnvelope()">Open</button>
+  </div>
+
+  <!-- Envelope -->
+  <div id="envelope" class="hidden">
+    <div class="envelope" onclick="openLetter()">💌</div>
+    <p>Click this</p>
+  </div>
+
+  <!-- Letter -->
+  <div id="letter" class="hidden">
+    <h2>Hey Devil 😈</h2>
+    <p id="text"></p>
+
+    <!-- Sweet Memories -->
+    <div class="memories">
+      <h2>💖 Some Sweet Memories</h2>
+
+      <img src="memory1.jpg">
+
+      <p>Every moment with you is special and unforgettable 🤝✨</p>
+    </div>
+
+    <button onclick="showFinal()">Continue</button>
+  </div>
+
+  <!-- Final -->
+  <div id="final" class="hidden">
+    <h1>🎉 Happy Birthday Devil 😈🎂</h1>
+    <p>You are one of the most special persons in my life 🤝💖</p>
+  </div>
+
+</div>
+
+<canvas id="fireworks"></canvas>
+
+<audio autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-happyrock.mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
